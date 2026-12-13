@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " s ",
+    "sps",
+    " s "
+  ],
+  "key": {
+    "s": "minecraft:snowball",
+    "p": "minecraft:packed_ice"
+  },
+  "result": {
+    "id": "minecraft:ice_ball",
+    "count": 4
+  }
+}
