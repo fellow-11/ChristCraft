@@ -11,7 +11,7 @@
 [<img src="https://github.com/intergrav/devins-badges/blob/v3/assets/cozy/documentation/ghpages_64h.png?raw=true" alt="Docs" height="50"/>](https://github.com/fellow-11/ChristCraft/wiki)
 </div>
 
-### *This branch targets Minecraft 26.3. For other supported versions, see the [repository branches](https://github.com/fellow-11/ChristCraft/branches).*
+### *This branch targets Minecraft 26.4. For other supported versions, see the [repository branches](https://github.com/fellow-11/ChristCraft/branches).*
 
 ## What is this mod?
 The purpose of this project is to remove spiritism and violence where possible, while maintaining most mechanics—specifically, trying to keep Minecraft fun and balanced.
